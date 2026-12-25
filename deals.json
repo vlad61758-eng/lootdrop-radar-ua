@@ -1,0 +1,43 @@
+{
+  "updated": "2026-12-25T20:37:53.212833+00:00",
+  "bot": "LootDropRadarUA_bot",
+  "analytics": "",
+  "items": [
+    {
+      "id": "epic:b147a2be906141109b85a94b5a8d54e0",
+      "title": "DEATHLOOP",
+      "store": "Epic Games",
+      "old_price": null,
+      "new_price": 0.0,
+      "discount_pct": 100,
+      "rating": null,
+      "image_url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
+      "store_url": "https://store.epicgames.com/en-US/p/deathloop",
+      "ends_at": "2026-12-26T16:00:00.000Z"
+    },
+    {
+      "id": "steam:595440",
+      "title": "CPU Invaders",
+      "store": "Steam",
+      "old_price": 24.99,
+      "new_price": 1.24,
+      "discount_pct": 95,
+      "rating": 86,
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/595440/capsule_231x87.jpg?t=1784075414",
+      "store_url": "https://www.cheapshark.com/redirect?dealID=EN6Cz9ieC18Ritx4WEP8C3JV9Cv2WIrm5%2F7E8taw424%3D",
+      "ends_at": null
+    },
+    {
+      "id": "steam:960990",
+      "title": "Beyond: Two Souls",
+      "store": "Steam",
+      "old_price": 19.99,
+      "new_price": 0.99,
+      "discount_pct": 95,
+      "rating": 84,
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960990/capsule_231x87.jpg?t=1667468566",
+      "store_url": "https://www.cheapshark.com/redirect?dealID=C75l48M%2FPQAXVl21%2FXFDKYJrhNi4uRyhwWKmdHbTHlw%3D",
+      "ends_at": null
+    }
+  ]
+}
