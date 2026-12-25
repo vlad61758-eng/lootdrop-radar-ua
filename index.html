@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1019">
+<meta name="description" content="Роздачі Epic Games і добірка великих знижок Steam для ПК.">
+<link rel="icon" href="./avatar.jpg"><title>LootDrop Radar — ігри для ПК</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--fog:#a7b6cb;--blue:#62deff;--accent:#ffc570;--edge:#273344}
+body{margin:0;color:#f6f9ff;font-family:"Segoe UI",system-ui,sans-serif;background:#0b1019;min-height:100svh}
+main{width:min(1060px,91%);margin:auto;padding:clamp(16px,5vh,62px) 0 24px}
+header,.brand,.heading,.offer,.price,.more,footer,.cta,.tag{display:flex;align-items:center}
+header,.heading,footer{justify-content:space-between}
+.brand{font-size:24px;font-weight:800;letter-spacing:-1px;gap:11px}
+.brand b{font-weight:500;color:var(--blue)}
+.logo{width:43px;height:43px}
+button,a{font:inherit;text-decoration:none;color:inherit;cursor:pointer}
+button{display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--edge);border-radius:50%;background:#141e2b}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+#message{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:2;background:#fff;color:#09101b;padding:12px 18px;border-radius:14px;text-align:center}
+#message:empty{display:none}
+.heading{margin:clamp(32px,6vh,72px) 0 24px;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(31px,4.25vw,52px);letter-spacing:-.05em;line-height:1.07;margin:0;font-weight:800}
+time,footer,small,p{font-size:14px;color:var(--fog)}
+time{display:flex;align-items:center;gap:8px}
+time:before{content:"";width:7px;height:7px;background:currentColor;border-radius:50%}
+time.fresh:before{background:var(--blue);box-shadow:0 0 11px #52cbff91}
+section{display:grid;grid-template-columns:1.38fr 1fr;gap:32px}
+#feature{display:flex;flex-direction:column;position:relative;isolation:isolate;overflow:hidden;background:#162335;border-radius:24px;min-height:404px;padding:29px;justify-content:space-between}
+#feature:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#060b15 0%,#060b15db 18%,#090e1a00 66%)}
+img{object-fit:cover;display:block}
+#feature img{position:absolute;inset:0;z-index:-2;width:100%;height:88%;transition:transform .35s}
+#feature:hover img{transform:scale(1.035)}
+.tag{align-self:flex-start;gap:8px;border-radius:9px;background:var(--accent);color:#211409;font-size:17px;font-weight:800;padding:8px 14px}
+#feature small{color:#e2eaf6;font-weight:600}
+#feature h2{font-size:clamp(32px,3.5vw,48px);margin:6px 0 12px;letter-spacing:-.045em;line-height:1.05;overflow-wrap:anywhere}
+.more{gap:9px;font-weight:600;color:var(--blue)}
+.more svg{width:19px}
+aside{display:flex;flex-direction:column;justify-content:center;gap:0;min-width:0}
+aside h2{font-size:21px;margin:0 0 6px;letter-spacing:-.03em}
+.offer{gap:16px;padding:19px 0;border-bottom:1px solid var(--edge)}
+.offer:hover strong,.more:hover{color:var(--blue)}
+.offer img{width:32%;height:79px;border-radius:11px;background:#1c2939}
+.offer strong{font-size:17px;display:block;line-height:1.2;margin-bottom:10px;overflow-wrap:anywhere}
+.price{gap:9px;flex-wrap:wrap;font-weight:700}
+.price b{background:#15394a;color:var(--blue);padding:3px 7px;border-radius:6px;font-size:14px}
+s{font-size:13px;color:var(--fog);font-weight:400}
+.cta{gap:11px;background:var(--blue);color:#051c29;padding:18px 12px;border-radius:15px;font-size:18px;justify-content:center;font-weight:750;margin-top:26px;transition:background .2s}
+.cta:hover{background:#9deaff}.cta[aria-disabled=true]{background:#23384b;color:#c6dae8;cursor:default}
+p{text-align:center;margin:12px 0 0;line-height:1.5}
+footer{margin-top:32px;border-top:1px solid var(--edge);padding-top:18px;gap:6px;flex-wrap:wrap;font-size:13px}
+footer a{text-decoration:underline;text-underline-offset:3px}
+[hidden]{display:none!important}
+@media(max-width:850px){
+ main{max-width:550px;padding-top:18px}
+ section{grid-template-columns:1fr;gap:21px}
+ .brand{font-size:21px}.logo,button{width:36px;height:36px}
+ .heading{margin:24px 0 16px;gap:8px}
+ h1{font-size:32px}time{font-size:13px}
+ #feature{min-height:0;aspect-ratio:1.4;padding:18px;border-radius:18px}
+ #feature h2{font-size:clamp(25px,7vw,35px);margin-bottom:7px}
+ #feature small{font-size:12px}
+ .tag{font-size:14px;padding:6px 10px}
+ aside h2{font-size:18px;margin:0}
+ .offer{padding:13px 0;gap:12px}.offer img{height:62px;width:30%}
+ .offer strong{font-size:16px;margin-bottom:6px}
+ .price{font-size:14px;gap:7px}.price b{font-size:13px}
+ .cta{margin-top:19px;font-size:17px;padding:16px 6px}
+ footer{margin-top:22px;padding-top:12px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand">
+<svg class="logo" viewBox="0 0 48 48" fill="none" stroke="#63defe" stroke-linejoin="round" stroke-width="3">
+<path d="M4 13 24 3l20 10v22L24 45 4 35Z" fill="#103347"/><path d="m4 13 20 10 20-10M24 23v22M4 21l20 10 20-10"/>
+<path d="m14 8 20 10v12l-5 2.5v-12l-20-10Z" fill="#ffd187" stroke="#ffd187" stroke-width="1"/>
+</svg>
+<span>LootDrop <b>Radar</b></span></div>
+<button id="share" aria-label="Поділитися добіркою"><svg width="19" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="5" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8 11 7-5M8 13l7 5"/></svg></button>
+</header>
+<div class="heading"><h1>Ігри зі знижками</h1><time id="stamp">Оновлюємо добірку…</time></div>
+<section>
+<a id="feature" hidden rel="noopener noreferrer" target="_blank">
+<span class="tag"></span><div><small></small><h2></h2>
+<span class="more">До магазину <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 16 16 4M5 4h11v11"/></svg></span></div>
+</a>
+<aside>
+<h2 id="sub"></h2><div id="list"></div>
+<a class="cta" id="bot" aria-disabled="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor"><path d="M21.7 3.1 2.4 10.6c-1.3.5-1.3 1.3-.2 1.7l5 1.6 11.6-7.3c.5-.3.9-.1.5.3l-9.4 8.5 7.9 5.7c.9.6 1.6.3 1.8-.8l3.2-15.7c.3-1.2-.2-1.9-1.1-1.5Z"/></svg>Відкрити Telegram-бота</a>
+<p id="hint">Бот ще не підключений</p>
+</aside>
+</section>
+<footer><span>Ціни для США у USD. У твоєму регіоні вони можуть відрізнятися.</span><span>Дані <a href="https://store.epicgames.com/free-games">Epic Games</a> та <a href="https://www.cheapshark.com/">CheapShark</a></span></footer>
+<div id="message" role="status"></div>
+</main>
+<script>
+const $=s=>document.querySelector(s), node=(tag,t)=>{const x=document.createElement(tag);x.textContent=t;return x}
+const query=new URLSearchParams(location.search)
+const param=k=>(query.get('utm_'+k)||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,18)
+const source=param('source')||'direct',medium=param('medium'),campaign=param('campaign')
+const start=['hub',source,medium,campaign].filter(Boolean).join('_')
+const money=v=>'$'+Number(v).toFixed(2)
+const stamp=$('#stamp'),hero=$('#feature')
+function notify(text){$('#message').textContent=text;setTimeout(()=>$('#message').textContent='',3200)}
+$('#share').onclick=async()=>{
+ try{
+ const url=location.origin+location.pathname+'?utm_source=share'
+ if(navigator.share)await navigator.share({title:document.title,url})
+ else{await navigator.clipboard.writeText(url);notify('Посилання скопійовано')}
+ }catch(e){if(e.name!=='AbortError')notify('Скопіюй адресу сторінки в браузері')}
+}
+function render(data){
+ function track(action){
+ const entry=JSON.stringify({action,source,medium,campaign,at:new Date().toISOString()})
+ try{const k='lootdrop_'+action;localStorage.setItem(k,String(Number(localStorage.getItem(k))+1))}catch{}
+ if(/^https:\/\//.test(data.analytics))navigator.sendBeacon?.(data.analytics,entry)
+ }
+ if(/^[A-Za-z]\w{1,28}bot$/i.test(data.bot)){
+ const a=$('#bot');a.href='https://t.me/'+data.bot+'?start='+start;a.removeAttribute('aria-disabled')
+ a.onclick=()=>track('telegram');$('#hint').textContent='Більше роздач і пошук ігор за назвою'
+ }
+ const age=Date.now()-Date.parse(data.updated)
+ const valid=age>=-300000&&age<8*3600000
+ const items=data.items.filter(g=>valid&&(!g.ends_at||Date.parse(g.ends_at)>Date.now())&&
+ /^https:\/\/(store\.epicgames\.com|www\.cheapshark\.com)\//.test(g.store_url)).slice(0,3)
+ stamp.textContent=valid?'Оновлено о '+new Date(data.updated).toLocaleTimeString('uk-UA',{hour:'2-digit',minute:'2-digit'}):'Дані застаріли'
+ if(valid)stamp.className='fresh'
+ if(!items.length){$('#sub').textContent='Зараз немає підтверджених пропозицій';return}
+ $('#sub').textContent=items.length>1?(items.slice(1).every(g=>g.store==='Steam')?'Вигідно у Steam':'Ще пропозиції'):'Шукай інші ігри в боті'
+ items.forEach((g,i)=>{
+ const a=i?document.createElement('a'):hero,img=new Image()
+ img.alt='';img.referrerPolicy='no-referrer'
+ if(/^https:\/\//.test(g.image_url))img.src=g.image_url
+ img.onerror=()=>img.remove()
+ a.prepend(img);a.href=g.store_url;a.onclick=()=>track('offer_'+(i+1))
+ const sale=g.new_price===0?'Безкоштовно':'−'+g.discount_pct+'%'
+ if(!i){
+ hero.hidden=false;$('.tag').textContent=sale+(g.new_price?'  /  '+money(g.new_price):'')
+ $('#feature h2').textContent=g.title
+ $('#feature small').textContent=g.store+(g.ends_at?'   •   до '+new Date(g.ends_at).toLocaleString('uk-UA',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):'')
+ }else{
+ a.className='offer';a.target='_blank';a.rel='noopener noreferrer';a.title=g.store
+ const d=document.createElement('div'),p=document.createElement('div');p.className='price'
+ d.append(node('strong',g.title),p);p.append(node('b',sale))
+ if(g.old_price)p.append(node('s',money(g.old_price)))
+ if(g.new_price)p.append(money(g.new_price))
+ a.append(d);$('#list').append(a)
+ }
+ })
+ track('view')
+ const expires=Math.min(Date.parse(data.updated)+28800000,...items.filter(g=>g.ends_at).map(g=>Date.parse(g.ends_at)))
+ setTimeout(()=>location.reload(),Math.min(expires-Date.now()+500,3600000))
+}
+fetch('deals.json',{cache:'no-store'}).then(r=>r.json()).then(render).catch(()=>{
+ stamp.textContent='Не вдалося оновити';$('#sub').textContent='Перезавантаж сторінку за хвилину'
+})
+</script>
+</body>
+</html>
